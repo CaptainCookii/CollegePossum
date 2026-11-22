@@ -194,23 +194,8 @@ public class PinballManager : MonoBehaviour
         NPCDialogue.SetActive(true);
         for (int i = 0; i < currentTopicBalls; i++)
         {
-            bool left = Random.Range(0, 2) == 0;
-
-            GameObject p;
-            Transform s;
-
-            if (left)
-            {
-                p = leftBubble;
-                s = leftSpawn;
-            }
-            else
-            {
-                p = rightBubble;
-                s = rightSpawn;
-            }
-
-            Instantiate(p, s.position, Quaternion.identity);
+    
+            Instantiate(rightBubble, rightSpawn.position, Quaternion.identity);
 
             if (i < currentTopicBalls - 1)
             {
