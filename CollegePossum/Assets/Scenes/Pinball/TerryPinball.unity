@@ -5474,6 +5474,7 @@ GameObject:
   - component: {fileID: 977211217}
   - component: {fileID: 977211216}
   - component: {fileID: 977211215}
+  - component: {fileID: 977211219}
   m_Layer: 5
   m_Name: Vertical Anxiety UI
   m_TagString: Untagged
@@ -5571,6 +5572,26 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &977211219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 977211214}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8587d59a50b794b4697d7ba4a36ace03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnxietyLight
+  letters:
+  - {fileID: 1825012166}
+  - {fileID: 628905833}
+  - {fileID: 663764431}
+  - {fileID: 146234165}
+  - {fileID: 1244686406}
+  - {fileID: 1147719882}
+  - {fileID: 154453913}
 --- !u!1 &996155425
 GameObject:
   m_ObjectHideFlags: 0
@@ -5922,6 +5943,7 @@ GameObject:
   - component: {fileID: 1030642998}
   - component: {fileID: 1030642997}
   - component: {fileID: 1030642996}
+  - component: {fileID: 1030643000}
   m_Layer: 5
   m_Name: Horizontal Anxiety UI
   m_TagString: Untagged
@@ -6019,6 +6041,26 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &1030643000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1030642995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8587d59a50b794b4697d7ba4a36ace03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnxietyLight
+  letters:
+  - {fileID: 1261446734}
+  - {fileID: 487065560}
+  - {fileID: 1529064778}
+  - {fileID: 1912938810}
+  - {fileID: 1028482153}
+  - {fileID: 554495016}
+  - {fileID: 1050867119}
 --- !u!1 &1046619607
 GameObject:
   m_ObjectHideFlags: 0

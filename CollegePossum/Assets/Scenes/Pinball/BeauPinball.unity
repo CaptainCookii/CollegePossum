@@ -679,6 +679,7 @@ GameObject:
   - component: {fileID: 91469655}
   - component: {fileID: 91469654}
   - component: {fileID: 91469653}
+  - component: {fileID: 91469657}
   m_Layer: 5
   m_Name: Horizontal Anxiety UI
   m_TagString: Untagged
@@ -776,6 +777,26 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &91469657
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 91469652}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8587d59a50b794b4697d7ba4a36ace03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnxietyLight
+  letters:
+  - {fileID: 1092420181}
+  - {fileID: 1992943140}
+  - {fileID: 1656041210}
+  - {fileID: 2134627217}
+  - {fileID: 1743393075}
+  - {fileID: 1569274930}
+  - {fileID: 2119989731}
 --- !u!1 &102512392
 GameObject:
   m_ObjectHideFlags: 0
@@ -4895,6 +4916,7 @@ GameObject:
   - component: {fileID: 823443828}
   - component: {fileID: 823443827}
   - component: {fileID: 823443826}
+  - component: {fileID: 823443830}
   m_Layer: 5
   m_Name: Vertical Anxiety UI
   m_TagString: Untagged
@@ -4992,6 +5014,26 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &823443830
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 823443825}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8587d59a50b794b4697d7ba4a36ace03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnxietyLight
+  letters:
+  - {fileID: 687323485}
+  - {fileID: 1237590965}
+  - {fileID: 1158169486}
+  - {fileID: 76942812}
+  - {fileID: 320756099}
+  - {fileID: 8489000}
+  - {fileID: 1821747527}
 --- !u!4 &832388464 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 160577999431679106, guid: 33d644ae4efa94171af0c7070d1d8b8a, type: 3}

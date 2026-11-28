@@ -6384,6 +6384,7 @@ GameObject:
   - component: {fileID: 666321486}
   - component: {fileID: 666321485}
   - component: {fileID: 666321484}
+  - component: {fileID: 666321488}
   m_Layer: 5
   m_Name: Vertical Anxiety UI
   m_TagString: Untagged
@@ -6481,6 +6482,26 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &666321488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 666321483}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8587d59a50b794b4697d7ba4a36ace03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnxietyLight
+  letters:
+  - {fileID: 1031374033}
+  - {fileID: 791028093}
+  - {fileID: 1950769373}
+  - {fileID: 802995250}
+  - {fileID: 845419823}
+  - {fileID: 857543902}
+  - {fileID: 1896171674}
 --- !u!1001 &674288718
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -19641,6 +19662,7 @@ GameObject:
   - component: {fileID: 2029725050}
   - component: {fileID: 2029725049}
   - component: {fileID: 2029725048}
+  - component: {fileID: 2029725052}
   m_Layer: 5
   m_Name: Horizontal Anxiety UI
   m_TagString: Untagged
@@ -19738,6 +19760,26 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &2029725052
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2029725047}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8587d59a50b794b4697d7ba4a36ace03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnxietyLight
+  letters:
+  - {fileID: 246856825}
+  - {fileID: 391233684}
+  - {fileID: 631115474}
+  - {fileID: 1808481316}
+  - {fileID: 1253730465}
+  - {fileID: 239568712}
+  - {fileID: 1023302833}
 --- !u!1 &2041728303
 GameObject:
   m_ObjectHideFlags: 0

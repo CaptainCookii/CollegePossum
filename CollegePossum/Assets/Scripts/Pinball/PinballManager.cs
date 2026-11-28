@@ -236,6 +236,8 @@ public class PinballManager : MonoBehaviour
     public void PaddleHit()
     {
         currAnxiety += 2;
+        GameManager.Instance.currAnxiety = currAnxiety;
+
         if (hit.collided)
         {
             ActivateFranText();
@@ -348,7 +350,7 @@ public class PinballManager : MonoBehaviour
     {
         GameManager.Instance.currCoolPoints += cool;
         GameManager.Instance.totalCoolPoints += cool;
-        GameManager.Instance.currAnxiety += currAnxiety;
+        //GameManager.Instance.currAnxiety += currAnxiety;
         MusicManager.Instance.SetMusicLayer("Pachinko", false);
 
         coolText.gameObject.SetActive(false);
