@@ -1,11 +1,14 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using FMOD.Studio;
+using FMODUnity;
 
 public class MainMenuManager : MonoBehaviour
 {
 
     [SerializeField] private GameObject settingsMenu;
-    
+    [SerializeField] private EventReference mainMenuEvent;
+
     public void Start()
     {
         Invoke(nameof(StartMusic), .1f);
@@ -13,7 +16,7 @@ public class MainMenuManager : MonoBehaviour
 
     private void StartMusic()
     {
-        MusicManager.Instance.SetMusicLayer("Party", true);
+        MusicManager.Instance.SwitchMusic(MusicManager.MusicEvent.Home);
     }
 
     public void PlayGame()
@@ -23,8 +26,9 @@ public class MainMenuManager : MonoBehaviour
         if (CharacterSpawnManager.Instance != null)
         {
             CharacterSpawnManager.Instance.StartNewRun();
+            GameState.ResetRun();
         }
-        SceneManager.LoadScene("YarnSpinnerPrototype");
+        SceneManager.LoadScene("ClassesMenu");
     }
 
     public void Settings()

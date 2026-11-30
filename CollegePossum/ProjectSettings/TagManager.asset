@@ -9,6 +9,11 @@ TagManager:
   - AnxietyLimit
   - Piece
   - Chute
+  - Paddle
+  - Cool Pop-up Canvas
+  - Panel
+  - Door
+  - PopZone
   layers:
   - Default
   - TransparentFX
@@ -16,8 +21,8 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
+  - SpeechBubbles
+  - PopZone
   - 
   - 
   - 
