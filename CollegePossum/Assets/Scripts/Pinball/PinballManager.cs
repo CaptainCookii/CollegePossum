@@ -280,8 +280,7 @@ public class PinballManager : MonoBehaviour
             return;
 
         // Select a random inactive object
-        GameObject selected =
-            availableObjects[Random.Range(0, availableObjects.Count)];
+        GameObject selected = availableObjects[Random.Range(0, availableObjects.Count)];
 
         // If 3 are active, deactivate the oldest immediately
         if (activeObjects.Count >= 3)

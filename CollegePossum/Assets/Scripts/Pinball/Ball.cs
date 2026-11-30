@@ -27,15 +27,26 @@ public class Ball : MonoBehaviour
     {
         // If the ball is stuck, add a force in a randomized direction until it
         // becomes unstuck.
-
-        innerCircle.localScale -= Vector3.one * scale * Time.deltaTime;
-
-        if (innerCircle.localScale.x <= 0 || innerCircle.localScale.y <= 0)
+        if (touchedByPaddle)
         {
-            PinballManager.Instance.RemoveBall();
-            Destroy(gameObject);
-            return;
+            innerCircle.localScale -= Vector3.one * scale * Time.deltaTime;
+
+            if (innerCircle.localScale.x <= 0 || innerCircle.localScale.y <= 0)
+            {
+                PinballManager.Instance.RemoveBall();
+                Destroy(gameObject);
+                return;
+            }
+            
         }
+        // innerCircle.localScale -= Vector3.one * scale * Time.deltaTime;
+
+        // if (innerCircle.localScale.x <= 0 || innerCircle.localScale.y <= 0)
+        // {
+        //     PinballManager.Instance.RemoveBall();
+        //     Destroy(gameObject);
+        //     return;
+        // }
 
         if (rb.linearVelocity.magnitude < stuckSpeed)
         {
