@@ -22,6 +22,7 @@ public class CharacterSpawner : MonoBehaviour
     [Header("Spawned Characters")]
     public GameObject playerCharacter;
     public List<GameObject> spawnedNPCs = new List<GameObject>();
+    private bool hasSpawned;
 
     private void Awake()
     {
@@ -30,6 +31,10 @@ public class CharacterSpawner : MonoBehaviour
 
     public void SpawnCharacters()
     {
+        if (hasSpawned)
+            return;
+        hasSpawned = true;
+
         if (!ValidateSetup())
             return;
 

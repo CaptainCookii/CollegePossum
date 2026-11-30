@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
+using Yarn.Unity;
 
 
 [RequireComponent(typeof(SpriteRenderer), typeof(Collider2D))]
@@ -29,6 +30,13 @@ public class Door : MonoBehaviour, IPointerClickHandler, IPointerEnterHandler, I
 
     public void OnPointerClick(PointerEventData eventData)
     {
+
+        DialogueRunner dialogueRunner = FindFirstObjectByType<DialogueRunner>();
+
+        if (dialogueRunner != null && dialogueRunner.IsDialogueRunning)
+        {
+            return;
+        }
         if (!IsUnlocked())
         {
             Debug.Log($"{name} is locked: needs {requiredCoolPoints} cool points");
@@ -46,6 +54,9 @@ public class Door : MonoBehaviour, IPointerClickHandler, IPointerEnterHandler, I
             Debug.LogError("No RoomManager in the scene.");
             return;
         }
+
+        GameManager.Instance.currCoolPoints -= requiredCoolPoints;
+        RoomManager.Instance.LoadRoom(nextRoomPrefab);
 
         RoomManager.Instance.LoadRoom(nextRoomPrefab);
     }

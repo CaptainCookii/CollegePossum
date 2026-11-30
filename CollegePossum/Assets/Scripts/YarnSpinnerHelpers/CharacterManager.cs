@@ -17,7 +17,7 @@ public class CharacterManager : MonoBehaviour
     public float fadeDuration = 1.5f;
     [Header("Characters")]
     private Character[] characters;
-    
+
     private SpriteRenderer activeL;
     private SpriteRenderer activeR;
 
@@ -32,10 +32,13 @@ public class CharacterManager : MonoBehaviour
         }
         foreach (Character name in characters)
         {
+            if (name == null) continue;
+
             if (name.characterName == character)
             {
                 StartCoroutine(FadeTo(1f, name.left));
                 activeL = name.left;
+                break;
             }
         }
     }
@@ -51,10 +54,13 @@ public class CharacterManager : MonoBehaviour
         }
         foreach (Character name in characters)
         {
+            if (name == null) continue;
+
             if (name.characterName == character)
             {
                 StartCoroutine(FadeTo(1f, name.right));
                 activeR = name.right;
+                break;
             }
         }
     }
@@ -82,6 +88,7 @@ public class CharacterManager : MonoBehaviour
     [YarnCommand("ending")]
     public void Ending(string name)
     {
+        Debug.Log($"Ending: hiding {(activeL != null ? activeL.transform.parent.name : "NONE")} and {(activeR != null ? activeR.transform.parent.name : "NONE")}");
         StartCoroutine(FadeTo(0f, activeL));
         StartCoroutine(FadeTo(0f, activeR));
         MusicManager.Instance.SetMusicLayer(name, false);
@@ -106,6 +113,8 @@ public class CharacterManager : MonoBehaviour
 
     private IEnumerator FadeTo(float targetAlpha, SpriteRenderer overlay)
     {
+        if (overlay == null)
+            yield break;
         Color color = overlay.color;
         float startAlpha = color.a;
         float elapsed = 0f;
@@ -154,7 +163,21 @@ public class CharacterManager : MonoBehaviour
 
     private void Start()
     {
+        RefreshCharacters();
+
+        DialogueRunner runner = FindFirstObjectByType<DialogueRunner>();
+        if (runner != null)
+        {
+            runner.onDialogueComplete.AddListener(HidePortraits);
+        }
+    }
+
+    public void RefreshCharacters()
+    {
         characters = FindObjectsByType<Character>(FindObjectsSortMode.None);
+
+        activeL = null;
+        activeR = null;
 
         CharacterDialogue characterDialogue = new CharacterDialogue();
 
@@ -176,4 +199,13 @@ public class CharacterManager : MonoBehaviour
 
         Debug.Log(characters.Length);
     }
+
+    private void HidePortraits()
+    {
+        StartCoroutine(FadeTo(0f, activeL));
+        StartCoroutine(FadeTo(0f, activeR));
+    }
+
+
 }
+
