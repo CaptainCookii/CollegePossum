@@ -984,7 +984,7 @@ Transform:
   m_GameObject: {fileID: 583538412}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -7.35, y: -0.71, z: 0}
+  m_LocalPosition: {x: -4.08, y: 1.66, z: 0}
   m_LocalScale: {x: 0.76, y: 0.76, z: 0.76}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -1309,8 +1309,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -3564620415736647614, guid: 283a957c240af4f46a93c591a5fe2d4f, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Sprite: {fileID: -3008061312544797259, guid: b2930db5c9dd2ee4db761956b07b3bd6, type: 3}
+  m_Color: {r: 0.71120787, g: 0.8207547, b: 0.42973477, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -2319,6 +2319,57 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DarkOverlay
   overlay: {fileID: 1263498283}
   fadeDuration: 0.5
+--- !u!1 &1265286382
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1265286383}
+  - component: {fileID: 1265286384}
+  m_Layer: 0
+  m_Name: PartySceneManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1265286383
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1265286382}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2072078196}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1265286384
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1265286382}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86f1c571bedcc634189691638a2bf624, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartySceneManager
+  partyEvent:
+    Guid:
+      Data1: -254230984
+      Data2: 1137975434
+      Data3: -2052029288
+      Data4: 1430716876
+    Path: event:/Music
 --- !u!1001 &1281882554
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2370,6 +2421,26 @@ PrefabInstance:
     - target: {fileID: 1747948259366188922, guid: 757d8036a77b6f94baac4bef335899f7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4978655125085888714, guid: 757d8036a77b6f94baac4bef335899f7, type: 3}
+      propertyPath: partyEvent.Path
+      value: event:/MainMenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 4978655125085888714, guid: 757d8036a77b6f94baac4bef335899f7, type: 3}
+      propertyPath: partyEvent.Guid.Data1
+      value: -1484329762
+      objectReference: {fileID: 0}
+    - target: {fileID: 4978655125085888714, guid: 757d8036a77b6f94baac4bef335899f7, type: 3}
+      propertyPath: partyEvent.Guid.Data2
+      value: 1108893437
+      objectReference: {fileID: 0}
+    - target: {fileID: 4978655125085888714, guid: 757d8036a77b6f94baac4bef335899f7, type: 3}
+      propertyPath: partyEvent.Guid.Data3
+      value: -2070047825
+      objectReference: {fileID: 0}
+    - target: {fileID: 4978655125085888714, guid: 757d8036a77b6f94baac4bef335899f7, type: 3}
+      propertyPath: partyEvent.Guid.Data4
+      value: 295604148
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2773,6 +2844,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1265286383}
   - {fileID: 1281882555}
   - {fileID: 1642860527}
   - {fileID: 347928825}
@@ -2859,8 +2931,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 948175496052304186, guid: 036b3992ce395df4fb0a6aea4e22f38f, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Sprite: {fileID: -3008061312544797259, guid: b2930db5c9dd2ee4db761956b07b3bd6, type: 3}
+  m_Color: {r: 0.9622642, g: 0.5582948, b: 0.8332898, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
