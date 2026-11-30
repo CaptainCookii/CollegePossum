@@ -6,6 +6,7 @@ using System.Collections.Generic;
 using UnityEngine.TextCore.Text;
 using UnityEngine.SceneManagement;
 
+
 public class CharacterManager : MonoBehaviour
 {
 
@@ -20,6 +21,9 @@ public class CharacterManager : MonoBehaviour
 
     private SpriteRenderer activeL;
     private SpriteRenderer activeR;
+
+    private DialogueRunner runner;
+    private bool wasDialogueRunning;
 
     // a function which places a character on the left side of the narritive
 
@@ -170,12 +174,22 @@ public class CharacterManager : MonoBehaviour
     private void Start()
     {
         RefreshCharacters();
+        runner = FindFirstObjectByType<DialogueRunner>();
+    }
 
-        DialogueRunner runner = FindFirstObjectByType<DialogueRunner>();
-        if (runner != null)
+    private void Update()
+    {
+        if (runner == null)
+            return;
+
+        bool running = runner.IsDialogueRunning;
+
+        if (wasDialogueRunning && !running)
         {
-            runner.onDialogueComplete.AddListener(HidePortraits);
+            HidePortraits();
         }
+
+        wasDialogueRunning = running;
     }
 
     public void RefreshCharacters()
