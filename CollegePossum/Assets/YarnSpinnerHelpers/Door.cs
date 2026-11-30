@@ -18,6 +18,8 @@ public class Door : MonoBehaviour
     [Tooltip("Points needed to ENTER each room. Index = destination room.")]
     [SerializeField] float[] pointsToEnter = { 0, 10, 25 };
 
+    public DialogueRunner dialogueRunner;
+
     int NextRoomIndex => (GameState.currentRoom + 1) % spawner.RoomCount;
 
     float PointsNeeded =>
@@ -36,9 +38,9 @@ public class Door : MonoBehaviour
             ? $"Alright, I think i'm cool enough to proceed ({have}/{need})"
             : $"I don't think i'm cool enough to go in there yet ({have}/{need})";
     }
-    void Start()
+    void Awake()
     {
-        
+        dialogueRunner = FindFirstObjectByType<DialogueRunner>();
     }
 
     // Update is called once per frame
@@ -52,7 +54,7 @@ public class Door : MonoBehaviour
                 Camera.main.ScreenToWorldPoint(mousePosition);
             Collider2D hit = Physics2D.OverlapPoint(worldPosition);
 
-            if (hit != null && hit.gameObject == GameObject.FindGameObjectWithTag("Door"))
+            if (hit != null && hit.gameObject == GameObject.FindGameObjectWithTag("Door") && !dialogueRunner.IsDialogueRunning)
             {
                 RefreshMenu();
                 doorMenu.SetActive(true);
