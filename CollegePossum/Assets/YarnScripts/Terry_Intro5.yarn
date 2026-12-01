@@ -1,0 +1,12 @@
+﻿title: Terry_Intro5
+---
+<<set_left CharacterManager Terry>>
+<<set_music_theme CharacterManager Terrence true>>
+<<pause .15>>
+<<set_right CharacterManager Francine>>
+<<pause .15>>
+<<left CharacterManager>>
+<<pause .15>>
+Terry: It wouldn't be a party without a little jam!
+<<beginning CharacterManager Terry>>
+===

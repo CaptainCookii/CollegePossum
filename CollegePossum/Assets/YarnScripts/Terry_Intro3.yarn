@@ -1,0 +1,16 @@
+﻿title: Terry_Intro3
+---
+<<set_left CharacterManager Francine>>
+<<set_music_theme CharacterManager FCE true>>
+<<pause .15>>
+<<set_right CharacterManager Francine>>
+<<pause .15>>
+<<left CharacterManager>>
+<<pause .15>>
+Cine: That guitar...I saw one just like it in a dumpster last week.
+<<right CharacterManager>>
+<<pause .15>>
+Ellis: Maybe we can convince him to smash it. You know, like a rockstar.
+<<set_music_theme CharacterManager FCE false>>
+<<beginning CharacterManager Terry>>
+===

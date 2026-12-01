@@ -1,0 +1,12 @@
+﻿title: Beau_Intro2
+---
+<<set_left CharacterManager Beau>>
+<<set_music_theme CharacterManager Beau true>>
+<<pause .15>>
+<<set_right CharacterManager Francine>>
+<<pause .15>>
+<<left CharacterManager>>
+<<pause .15>>
+Beau: Francine Ellis passes the ball to Beau Taurmas! The crowd goes wild!
+<<beginning CharacterManager Beau>>
+===

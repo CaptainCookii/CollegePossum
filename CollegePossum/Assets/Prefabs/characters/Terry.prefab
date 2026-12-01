@@ -90,7 +90,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
       propertyPath: dialogueI.Array.size
-      value: 1
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
       propertyPath: dialogueP.Array.size
@@ -98,7 +98,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
       propertyPath: 'dialogueI.Array.data[0]'
-      value: Terry_Intro
+      value: Terry_Intro1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
+      propertyPath: 'dialogueI.Array.data[1]'
+      value: Terry_Intro2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
+      propertyPath: 'dialogueI.Array.data[2]'
+      value: Terry_Intro3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
+      propertyPath: 'dialogueI.Array.data[3]'
+      value: Terry_Intro4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
+      propertyPath: 'dialogueI.Array.data[4]'
+      value: Terry_Intro5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
+      propertyPath: 'dialogueI.Array.data[5]'
+      value: Terry_Intro6
       objectReference: {fileID: 0}
     - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
       propertyPath: 'dialogueP.Array.data[0]'

@@ -1,0 +1,12 @@
+﻿title: Beau_Intro5
+---
+<<set_left CharacterManager Beau>>
+<<set_music_theme CharacterManager Beau true>>
+<<pause .15>>
+<<set_right CharacterManager Francine>>
+<<pause .15>>
+<<left CharacterManager>>
+<<pause .15>>
+Beau: Why yes, I <i>have</i> been working out!
+<<beginning CharacterManager Beau>>
+===

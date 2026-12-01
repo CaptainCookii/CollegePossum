@@ -1,0 +1,16 @@
+﻿title: Beau_Intro3
+---
+<<set_left CharacterManager Francine>>
+<<set_music_theme CharacterManager FCE true>>
+<<pause .15>>
+<<set_right CharacterManager Francine>>
+<<pause .15>>
+<<left CharacterManager>>
+<<pause .15>>
+Fran: Here comes Beau.
+<<right CharacterManager>>
+<<pause .15>>
+Ellis: Looks like he's gearing up for an interception...
+<<set_music_theme CharacterManager FCE false>>
+<<beginning CharacterManager Terry>>
+===

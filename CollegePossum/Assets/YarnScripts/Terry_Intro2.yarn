@@ -1,0 +1,12 @@
+﻿title: Terry_Intro2
+---
+<<set_left CharacterManager Terry>>
+<<set_music_theme CharacterManager Terrence true>>
+<<pause .15>>
+<<set_right CharacterManager Francine>>
+<<pause .15>>
+<<left CharacterManager>>
+<<pause .15>>
+Terry: Gather 'round, you're just in time for a duet!
+<<beginning CharacterManager Terry>>
+===

@@ -1,0 +1,12 @@
+﻿title: Pam_Intro2
+---
+<<set_left CharacterManager Pamella>>
+<<set_music_theme CharacterManager Pam true>>
+<<pause .15>>
+<<set_right CharacterManager Francine>>
+<<pause .15>>
+<<left CharacterManager>>
+<<pause .15>>
+Pamella: Ugh, I <b>told</b> them this party needed a dress code.
+<<beginning CharacterManager Pamella>>
+===

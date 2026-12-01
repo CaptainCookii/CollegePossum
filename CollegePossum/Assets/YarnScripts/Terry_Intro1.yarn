@@ -1,0 +1,12 @@
+﻿title: Terry_Intro1
+---
+<<set_left CharacterManager Terry>>
+<<set_music_theme CharacterManager Terrence true>>
+<<pause .15>>
+<<set_right CharacterManager Francine>>
+<<pause .15>>
+<<left CharacterManager>>
+<<pause .15>>
+Terry: Oh, Francy! Nice seeing you here!
+<<beginning CharacterManager Terry>>
+===
