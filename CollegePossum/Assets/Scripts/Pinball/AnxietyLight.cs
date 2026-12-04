@@ -23,10 +23,6 @@ public class AnxietyLight : MonoBehaviour
         float maximum = GameManager.Instance.maxAnxiety;
 
         float percentage = Mathf.Clamp01(current/maximum);
-        Debug.Log("Current: " + current +
-          " Maximum: " + maximum +
-          " Percentage: " + percentage);
-
         int numberVisibleLetters = Mathf.FloorToInt(percentage * letters.Length);
 
         for (int i = 0; i < letters.Length; i++)

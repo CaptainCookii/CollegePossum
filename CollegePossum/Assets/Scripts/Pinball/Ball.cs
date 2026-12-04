@@ -8,7 +8,7 @@ public class Ball : MonoBehaviour
     private float unstuckForce = 10f;
 
     [SerializeField] private Transform innerCircle;
-    private float scale = 0.1f;
+    private float scale = 0.07f;
     private Vector3 storedScale;
 
     private Rigidbody2D rb;
