@@ -504,13 +504,14 @@ GameObject:
   - component: {fileID: 37707158}
   - component: {fileID: 37707160}
   - component: {fileID: 37707159}
+  - component: {fileID: 37707161}
   m_Layer: 5
   m_Name: Flash Anxiety
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &37707158
 RectTransform:
   m_ObjectHideFlags: 0
@@ -630,6 +631,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 37707157}
   m_CullTransparentMesh: 1
+--- !u!114 &37707161
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 37707157}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fb3f6ca09fde4675b2ad7c6764d8122, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlashAnxiety
+  flashText: {fileID: 37707159}
+  duration: 0.5
+  interval: 0.1
 --- !u!1001 &76460556
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9847,6 +9863,10 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Paddle
       objectReference: {fileID: 0}
+    - target: {fileID: 3416994442001569871, guid: 3bf273b8d80384e0fb8068190f3a807b, type: 3}
+      propertyPath: fa
+      value: 
+      objectReference: {fileID: 37707161}
     - target: {fileID: 3416994442001569871, guid: 3bf273b8d80384e0fb8068190f3a807b, type: 3}
       propertyPath: side
       value: 0
@@ -19886,6 +19906,8 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 37707158}
+  - {fileID: 1018080176}
   - {fileID: 246856824}
   - {fileID: 391233683}
   - {fileID: 631115473}
@@ -19893,8 +19915,6 @@ RectTransform:
   - {fileID: 1253730464}
   - {fileID: 239568711}
   - {fileID: 1023302832}
-  - {fileID: 37707158}
-  - {fileID: 1018080176}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -21220,6 +21240,10 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Paddle
       objectReference: {fileID: 0}
+    - target: {fileID: 3416994442001569871, guid: 3bf273b8d80384e0fb8068190f3a807b, type: 3}
+      propertyPath: fa
+      value: 
+      objectReference: {fileID: 37707161}
     - target: {fileID: 3416994442001569871, guid: 3bf273b8d80384e0fb8068190f3a807b, type: 3}
       propertyPath: side
       value: 1
