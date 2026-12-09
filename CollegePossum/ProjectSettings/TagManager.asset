@@ -14,6 +14,7 @@ TagManager:
   - Panel
   - Door
   - PopZone
+  - Pin
   layers:
   - Default
   - TransparentFX

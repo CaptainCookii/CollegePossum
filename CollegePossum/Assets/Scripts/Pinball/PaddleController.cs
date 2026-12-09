@@ -4,11 +4,18 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering;
 using FMODUnity;
+using TMPro;
+using UnityEngine.Animations;
+using System.Collections;
+using System.Data;
+using System;
 
 
 public class PaddleController : MonoBehaviour
 {
     [SerializeField] private EventReference bumperSound;
+
+    [SerializeField] private FlashAnxiety fa;
 
     // Enum to distinguish which side is which.
     public enum Side
@@ -82,6 +89,11 @@ public class PaddleController : MonoBehaviour
         {
             RuntimeManager.PlayOneShot(bumperSound, transform.position);
             PinballManager.Instance.PaddleHit();
+
+            fa.BeginFlash();
+
+           
+            
         }
 
         // Changing the angle based on key pressed.
@@ -117,4 +129,5 @@ public class PaddleController : MonoBehaviour
         rb.MovePosition(pivot.position + ros);
         rb.MoveRotation(currentAngle);
     }
+
 }

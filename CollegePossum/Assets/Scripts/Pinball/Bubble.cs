@@ -3,6 +3,7 @@ using System.Collections;
 using System.Runtime.CompilerServices;
 using UnityEngine;
 using FMODUnity;
+using TMPro;
 
 public class Bubble : MonoBehaviour
 {
@@ -12,11 +13,14 @@ public class Bubble : MonoBehaviour
     [SerializeField] private Transform bubbleSprite;
     [SerializeField] private float launchForce = 8f;
     [SerializeField] private EventReference bubbleSound;
+    [SerializeField] private TMP_Text bubbleText;
 
     private Vector2 spawnVector;
     private bool popped = false;
     private float horizontal;
     private Rigidbody2D rb;
+
+    private string[] bubbleTextMessages = {"Cool!", "Fire.", "Omg?", "Nice.", "Great!"};
 
     void Start()
     {
@@ -33,12 +37,15 @@ public class Bubble : MonoBehaviour
         {
             horizontal = -1f;
         }
+
+        int msg = UnityEngine.Random.Range(0, bubbleTextMessages.Length);
+        bubbleText.text = bubbleTextMessages[msg];
     }
 
     // Update is called once per frame
     void FixedUpdate()
     {
-        spawnVector.x = Mathf.Clamp01(spawnVector.x - 0.5f * Time.deltaTime);
+        spawnVector.x = Mathf.Clamp01(spawnVector.x - 0.25f * Time.deltaTime);
         spawnVector.y = Mathf.Clamp01(spawnVector.y + 0.5f * Time.deltaTime);
 
         Vector2 direction = new Vector2(spawnVector.x * horizontal * 5f, spawnVector.y);

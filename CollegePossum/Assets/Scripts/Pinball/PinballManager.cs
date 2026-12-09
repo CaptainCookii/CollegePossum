@@ -209,23 +209,8 @@ public class PinballManager : MonoBehaviour
         NPCDialogue.SetActive(true);
         for (int i = 0; i < currentTopicBalls; i++)
         {
-            bool left = Random.Range(0, 2) == 0;
-
-            GameObject p;
-            Transform s;
-
-            if (left)
-            {
-                p = leftBubble;
-                s = leftSpawn;
-            }
-            else
-            {
-                p = rightBubble;
-                s = rightSpawn;
-            }
-
-            Instantiate(p, s.position, Quaternion.identity);
+    
+            Instantiate(rightBubble, rightSpawn.position, Quaternion.identity);
 
             if (i < currentTopicBalls - 1)
             {
@@ -266,6 +251,8 @@ public class PinballManager : MonoBehaviour
     public void PaddleHit()
     {
         currAnxiety += 2;
+        GameManager.Instance.currAnxiety = currAnxiety;
+
         if (hit.collided)
         {
             ActivateFranText();
@@ -308,8 +295,7 @@ public class PinballManager : MonoBehaviour
             return;
 
         // Select a random inactive object
-        GameObject selected =
-            availableObjects[Random.Range(0, availableObjects.Count)];
+        GameObject selected = availableObjects[Random.Range(0, availableObjects.Count)];
 
         // If 3 are active, deactivate the oldest immediately
         if (activeObjects.Count >= 3)
@@ -382,6 +368,7 @@ public class PinballManager : MonoBehaviour
         GameManager.Instance.currCoolPoints += cool;
         GameManager.Instance.totalCoolPoints += cool;
         GameManager.Instance.currAnxiety = 0;
+        //GameManager.Instance.currAnxiety += currAnxiety;
         MusicManager.Instance.SetMusicLayer("Pachinko", false);
         MusicManager.Instance.SetAnxietyLayer(0);
 

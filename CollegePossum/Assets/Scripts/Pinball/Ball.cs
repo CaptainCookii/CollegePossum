@@ -6,7 +6,11 @@ public class Ball : MonoBehaviour
     private float stuckTime = 1.5f;
     private float stuckSpeed = 0.1f;
     private float unstuckForce = 10f;
-    
+
+    [SerializeField] private Transform innerCircle;
+    private float scale = 0.08f;
+    private Vector3 storedScale;
+
     private Rigidbody2D rb;
     private float stuckTimer = 0f;
 
@@ -16,12 +20,33 @@ public class Ball : MonoBehaviour
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+        storedScale = innerCircle.localScale;
     }
 
     private void Update()
     {
         // If the ball is stuck, add a force in a randomized direction until it
         // becomes unstuck.
+        if (touchedByPaddle)
+        {
+            innerCircle.localScale -= Vector3.one * scale * Time.deltaTime;
+
+            if (innerCircle.localScale.x <= 0 || innerCircle.localScale.y <= 0)
+            {
+                PinballManager.Instance.RemoveBall();
+                Destroy(gameObject);
+                return;
+            }
+            
+        }
+        // innerCircle.localScale -= Vector3.one * scale * Time.deltaTime;
+
+        // if (innerCircle.localScale.x <= 0 || innerCircle.localScale.y <= 0)
+        // {
+        //     PinballManager.Instance.RemoveBall();
+        //     Destroy(gameObject);
+        //     return;
+        // }
 
         if (rb.linearVelocity.magnitude < stuckSpeed)
         {
@@ -48,6 +73,11 @@ public class Ball : MonoBehaviour
         {
             touchedByPaddle = true;
             Debug.Log("ball touched paddle!");
+        }
+
+        if (c.gameObject.CompareTag("Pin"))
+        {
+            innerCircle.localScale = storedScale;
         }
     }
 }
