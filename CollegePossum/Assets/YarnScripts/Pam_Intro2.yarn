@@ -7,6 +7,6 @@
 <<pause .15>>
 <<left CharacterManager>>
 <<pause .15>>
-Pamella: Ugh, I <b>told</b> them this party needed a dress code.
+???: Ugh, I <b>told</b> them this party needed a dress code.
 <<beginning CharacterManager Pamella>>
 ===

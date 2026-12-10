@@ -93,7 +93,14 @@ public class CharacterDialogue : MonoBehaviour
     {
         //MusicManager.Instance.SetMusicLayer(character.characterMusicRef, true);
         //MusicManager.Instance.SetMusicLayer("FCE", false);
-        dialogueRunner.StartDialogue(character.dialogueP[Random.Range(0, character.dialogueP.Length)]);
+        if (character.dialogueP.Length != 0)
+        {
+            dialogueRunner.StartDialogue(character.dialogueP[0]);
+        }
+        else
+        {
+            dialogueRunner.StartDialogue(character.dialogueV[Random.Range(0, character.dialogueV.Length)]);
+        }
         interactable = false;
     }
 }

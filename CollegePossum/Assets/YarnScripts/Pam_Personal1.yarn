@@ -1,0 +1,55 @@
+﻿title: Pam_Personal1
+---
+<<set_left CharacterManager Pamella>>
+<<pause .15>>
+<<set_right CharacterManager Francine>>
+<<pause .15>>
+<<right CharacterManager>>
+<<pause .15>>
+The woman is smiling at something on her phone as you approach. It’s not the half-smile of someone coming across a vaguely funny post, but a real smile, something that shows all of her teeth. You’d describe it as cheerful, until you see her eyes.
+They’re narrowed, deadly, adorned with eyelashes that are way too long to be natural but fit perfectly on her face. Her immaculately manicured fingers are moving a mile a minute on her keyboard.
+She is going in for the kill and <i>reveling</i> in it. You get the sense that you are way out of your depth. Approach with caution.
+-> That skirt is a little outdated, don’t you think?
+    Her eyes flick up from her phone just long enough to look you up and down.
+    Whatever she sees there makes her grimace.
+    <<left CharacterManager>>
+    <<pause .15>>
+    ???: It’s what people who know what they’re talking about would call timeless, actually.
+    ???: That trenchcoat, on the other hand… that’s just aged. Like, definitely older than me, and probably older than you…
+    She’s fishing for your name.
+    <<right CharacterManager>>
+    <<pause .15>>
+    Francine: Francine
+    <<left CharacterManager>>
+    <<pause .15>>
+    ???: And probably older than you, Francine. Thrifting is great, but only if you have taste.
+-> Hey, I’m Francine Ellis.
+    Her eyes don’t leave her phone.
+    <<left CharacterManager>>
+    <<pause .15>>
+    ???: And?
+    <<right CharacterManager>>
+    <<pause .15>>
+    And what, Fran?? And What????? Quickly!
+    Francine: ...and, I, um, wanted to say hi?
+    <<left CharacterManager>>
+    <<pause .15>>
+    She huffs.
+    ???: And I wanted to be left alone, but we can’t all get what we want, Francine.
+    Her eyes finally flick away from her phone to look you up and down.
+-> Hi! Your makeup is so pretty! I’m Francine.
+    She looks up from her phone, her smile falling away.
+    <<left CharacterManager>>
+    <<pause .15>>
+    ???: Thaaaaanks.
+    ???: I’d say the same about your makeup, but… you know.
+    She looks you up and down.
+She zeros in on something, and her eyes narrow in that deadly way. She points a sharp nail somewhere near the hem of your trenchcoat.
+???: You know that has a hole in it, right?
+Oh no. This is a nightmare. You struggle to find a cool and collected reply.
+???: You should probably fix that. Or just throw it away, that works too.
+Her attention returns to her phone, her fingers already back to their relentless pace. You’ve begun to rollerskate backwards when she speaks up again.
+Pamella: I’m <b>PAMELLA POSA</b>, by the way. Don’t wear it out.
+<<set_music_theme CharacterManager Pam false>>
+<<ending CharacterManager Pam>>
+===

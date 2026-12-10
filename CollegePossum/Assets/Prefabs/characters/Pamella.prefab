@@ -90,15 +90,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
       propertyPath: dialogueI.Array.size
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
       propertyPath: dialogueP.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
+      propertyPath: dialogueV.Array.size
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
       propertyPath: 'dialogueI.Array.data[0]'
-      value: Pam_Intro1
+      value: Pam_Intro2
       objectReference: {fileID: 0}
     - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
       propertyPath: 'dialogueI.Array.data[1]'
@@ -110,10 +114,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
       propertyPath: 'dialogueP.Array.data[0]'
-      value: Pam_Boots
+      value: Pam_Personal1
       objectReference: {fileID: 0}
     - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
       propertyPath: 'dialogueP.Array.data[1]'
+      value: Pam_Dumpster
+      objectReference: {fileID: 0}
+    - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
+      propertyPath: 'dialogueV.Array.data[0]'
+      value: Pam_Boots
+      objectReference: {fileID: 0}
+    - target: {fileID: 1075756980971501237, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}
+      propertyPath: 'dialogueV.Array.data[1]'
       value: Pam_Dumpster
       objectReference: {fileID: 0}
     - target: {fileID: 2668797374239059930, guid: 25e701807979cff4b840151e2ea3f54a, type: 3}

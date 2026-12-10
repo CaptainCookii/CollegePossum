@@ -12,5 +12,6 @@ public class Character : MonoBehaviour
     public SpriteRenderer right;
     public string pinballScene;
     public string[] dialogueI;
+    public string[] dialogueV;
     public string[] dialogueP;
 }
