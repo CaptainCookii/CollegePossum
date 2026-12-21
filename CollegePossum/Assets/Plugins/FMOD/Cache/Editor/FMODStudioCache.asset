@@ -90,7 +90,7 @@ MonoBehaviour:
   Name: Anxiety
   StudioPath: 
   Min: 0
-  Max: 3
+  Max: 4
   Default: 0
   ID:
     data1: 3543409930
@@ -161,7 +161,7 @@ MonoBehaviour:
   - {fileID: -4640674741671933701}
   MinDistance: 1
   MaxDistance: 20
-  Length: 257793
+  Length: 291310
 --- !u!114 &-4640674741671933701
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -307,10 +307,10 @@ MonoBehaviour:
   Path: CollegePossumFMOD/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639307977678145952
+  lastModified: 639325766277855264
   FileSizes:
   - Name: Desktop
-    Value: 6021600
+    Value: 6842624
   Exists: 1
 --- !u!114 &-3048276034033924619
 MonoBehaviour:
@@ -351,7 +351,7 @@ MonoBehaviour:
   Path: CollegePossumFMOD/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639305481514043844
+  lastModified: 639325766277871189
   FileSizes:
   - Name: Desktop
     Value: 2326
@@ -427,13 +427,13 @@ MonoBehaviour:
     Data4: -2106206483
   Banks:
   - {fileID: -3176906994318221121}
-  IsStream: 0
+  IsStream: 1
   Is3D: 0
-  IsOneShot: 1
+  IsOneShot: 0
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 0
+  Length: 96000
 --- !u!114 &-2289604727749251927
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -614,7 +614,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -3016069254280760384}
   cacheVersion: 131848
-  cacheTime: 639307977678145952
+  cacheTime: 639325766277871189
   SerializableEventsDict:
   - key: event:/SFX/pachinko_sounds/pachinko_clink_6
     index: 0
@@ -926,7 +926,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 53172
+  Length: 74823
 --- !u!114 &4900183314321610399
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -412,7 +412,7 @@ public class PinballManager : MonoBehaviour
     {
         GameManager.Instance.currCoolPoints += cool;
         GameManager.Instance.totalCoolPoints += cool;
-        GameManager.Instance.currAnxiety += currAnxiety;
+        //GameManager.Instance.currAnxiety += currAnxiety;
         MusicManager.Instance.SetMusicLayer("Pachinko", false);
         Debug.Log("Exiting conversation, " + "Cool: " + cool + " Anxiety: " + currAnxiety);
         SceneManager.LoadScene("YarnSpinnerPrototype");

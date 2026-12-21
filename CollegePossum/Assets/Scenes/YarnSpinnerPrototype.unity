@@ -271,7 +271,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &140045201
 Transform:
   m_ObjectHideFlags: 0
@@ -555,6 +555,7 @@ MonoBehaviour:
   - 0
   - 50
   - 100
+  dialogueRunner: {fileID: 0}
 --- !u!1 &381543060
 GameObject:
   m_ObjectHideFlags: 0
@@ -984,7 +985,7 @@ Transform:
   m_GameObject: {fileID: 583538412}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -4.08, y: 1.66, z: 0}
+  m_LocalPosition: {x: -7.65, y: -1.71, z: 0}
   m_LocalScale: {x: 0.76, y: 0.76, z: 0.76}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -1309,8 +1310,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -3008061312544797259, guid: b2930db5c9dd2ee4db761956b07b3bd6, type: 3}
-  m_Color: {r: 0.71120787, g: 0.8207547, b: 0.42973477, a: 1}
+  m_Sprite: {fileID: 6451063993989837773, guid: 93a5e727ff2d44a09a2f4c17ace22c08, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -1477,7 +1478,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -3008061312544797259, guid: b2930db5c9dd2ee4db761956b07b3bd6, type: 3}
+  m_Sprite: {fileID: 2417341873043215152, guid: ce572cf727323494bae3880503ecdfd9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1588,8 +1589,8 @@ Transform:
   m_GameObject: {fileID: 779511307}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.7718301, y: 1.63605, z: 0}
-  m_LocalScale: {x: 0.76, y: 0.76, z: 0.76}
+  m_LocalPosition: {x: 3.5689, y: 1.0094, z: 0}
+  m_LocalScale: {x: 0.77786, y: 0.78014, z: 0.76}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 140045201}
@@ -1968,7 +1969,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1076445410
 Transform:
   m_ObjectHideFlags: 0
@@ -2931,8 +2932,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -3008061312544797259, guid: b2930db5c9dd2ee4db761956b07b3bd6, type: 3}
-  m_Color: {r: 0.9622642, g: 0.5582948, b: 0.8332898, a: 1}
+  m_Sprite: {fileID: 9027823133293704245, guid: 39e0053bbda9e4a62b2ec89fc83627be, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
